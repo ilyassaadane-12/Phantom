@@ -1,79 +1,60 @@
 <div align="center">
-<p>
-    <img width="200" src="https://raw.githubusercontent.com/CCBlueX/LiquidCloud/master/LiquidBounce/liquidbounceLogo.svg">
-</p>
 
-[Website](https://liquidbounce.net) |
-[Forum](https://forums.ccbluex.net) |
-[Discord](https://liquidbounce.net/discord) |
-[YouTube](https://youtube.com/CCBlueX) |
-[X](https://x.com/CCBlueX)
+# Phantom
+
+**A community-maintained LiquidBounce-derived client for Minecraft 1.21.11**
+
+[Source](https://github.com/ilyassaadane-12/Phantom) · [Issues](https://github.com/ilyassaadane-12/Phantom/issues)
+
 </div>
 
-LiquidBounce is a free and open-source mixin-based injection hacked client using the Fabric API for Minecraft.
+## About
 
-## Issues
+Phantom is a community-maintained fork based on [LiquidBounce](https://github.com/CCBlueX/LiquidBounce), using the Fabric modding toolchain. This repository contains the source code and build configuration for the project.
 
-If you notice any bugs or missing features, you can let us know by opening an
-issue [here](https://github.com/CCBlueX/LiquidBounce/issues).
+Phantom is not an official CCBlueX release. The upstream project and its contributors retain their original attribution.
 
-## License
+## Requirements
 
-This project is subject to the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html). This
-does only apply for source code located directly in this clean repository. During the development and compilation
-process, additional source code may be used to which we have obtained no rights. Such code is not covered by the GPL
-license.
+- Java Development Kit (JDK) 21
+- Git
+- Node.js (required by the bundled theme build)
 
-For those who are unfamiliar with the license, here is a summary of its main points. This is by no means legal advice
-nor legally binding.
+## Build
 
-*Actions that you are allowed to do:*
+Clone the repository:
 
-- Use
-- Share
-- Modify
+```bash
+git clone https://github.com/ilyassaadane-12/Phantom.git
+cd Phantom
+```
 
-*If you do decide to use ANY code from the source:*
+On Linux or macOS:
 
-- **You must disclose the source code of your modified work and the source code you took from this project. This means
-  you are not allowed to use code from this project (even partially) in a closed-source (or even obfuscated)
-  application.**
-- **Your modified application must also be licensed under the GPL**
+```bash
+./gradlew build
+```
 
-## Setting up a Workspace
+On Windows:
 
-LiquidBounce uses Gradle; to make sure that it is installed properly, you can
-check [Gradle's website](https://gradle.org/install/). It also requires [Node.js](https://nodejs.org) to be installed for
-our [theme](https://github.com/CCBlueX/LiquidBounce/tree/nextgen/src-theme).
+```powershell
+.\gradlew.bat build
+```
 
-1. Clone the repository using `git clone --recurse-submodules https://github.com/CCBlueX/LiquidBounce`.
-2. CD into the local repository. (`cd LiquidBounce`)
-3. Run `./gradlew genSources` for better development experience (Optional).
-4. Open the folder as a Gradle project in your preferred IDE.
-5. Run the client. (`./gradlew runClient`)
+The build output is placed under `build/libs/`. A successful build has not been claimed until the Gradle task completes successfully in your environment.
 
-## Additional libraries
+## Development
 
-### Mixins
+Open the repository as a Gradle project in your IDE. To generate Minecraft sources (optional):
 
-Mixins can be used to modify classes at runtime before they are loaded. LiquidBounce uses it to inject its code into the
-Minecraft client. This way, none of Mojang's copyrighted code is shipped. If you want to learn more about it, check out
-its [Documentation](https://docs.spongepowered.org/5.1.0/en/plugin/internals/mixins.html).
+```bash
+./gradlew genSources
+```
 
-## Contributing
+## Upstream and licensing
 
-We appreciate contributions. So if you want to support us, feel free to make changes to LiquidBounce's source code and
-submit a pull request.
+This project is derived from [CCBlueX/LiquidBounce](https://github.com/CCBlueX/LiquidBounce). Original copyright notices and upstream attribution are retained in the source files.
 
-## Stats
+The upstream project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE). Modifications and distributions must comply with the applicable GPLv3 terms, including providing corresponding source code when required.
 
-![Alt](https://repobeats.axiom.co/api/embed/ad3a9161793c4dfe50934cd4442d25dc3ca93128.svg "Repobeats analytics image")
-
-## Imprint
-
-**CCBlueX**  
-Vahrenwalder Str. 269A
-30179 Hanover
-Germany
-
-**Owner and responsible for the content:** Marco Beyer
+Phantom is an independent community fork and is not affiliated with or endorsed by CCBlueX.
