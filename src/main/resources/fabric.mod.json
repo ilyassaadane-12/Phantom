@@ -3,16 +3,16 @@
   "id": "liquidbounce",
   "version": "${version}",
   "name": "Phantom",
-  "description": "Modified version of LiquidBounce by CCBlueX. A free mixin-based injection hacked-client for Minecraft using the Fabric modding toolchain.",
+  "description": "Phantom is a community-maintained LiquidBounce-derived Minecraft client for Minecraft 1.21.11, built with Fabric.",
   "authors": [
-    "CCBlueX"
+    "CCBlueX",
+    "ilyassaadane-12"
   ],
   "contributors": $contributors,
   "contact": {
-    "homepage": "https://liquidbounce.net/",
-    "sources": "https://github.com/CCBlueX/LiquidBounce/",
-    "issues": "https://github.com/CCBlueX/LiquidBounce/issues",
-    "email": "support@liquidbounce.net"
+    "homepage": "https://github.com/ilyassaadane-12/Phantom",
+    "sources": "https://github.com/ilyassaadane-12/Phantom",
+    "issues": "https://github.com/ilyassaadane-12/Phantom/issues"
   },
   "license": "GNU General Public License v3.0",
   "icon": "resources/liquidbounce/icon_64x64.png",
